@@ -67,7 +67,7 @@ const AboutSection = () => {
                   <div className="text-xs text-muted-foreground uppercase tracking-wider font-medium mb-1">
                     {item.label}
                   </div>
-                  <div className="text-sm text-foreground font-medium">{item.value}</div>
+                  <div className="text-sm text-foreground font-medium whitespace-pre-line">{item.value}</div>
                 </div>
               </div>
             ))}
