@@ -25,9 +25,12 @@ const HeroSection = () => {
               Senior QA Automation Engineer
             </span>
             <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-6 text-foreground">
-              Hello, I'm{" "}
-              <span className="text-gradient-primary">Rohith Ravi</span>{" "}
-              A QA Automation Expert
+              Hello,
+              <br />
+              I'm{" "}
+              <span className="text-gradient-primary">Rohith Ravi</span>
+              <br />
+              <span className="text-3xl md:text-4xl lg:text-5xl">QA Automation Expert</span>
             </h1>
             <p className="text-muted-foreground text-lg leading-relaxed mb-8 max-w-lg">
               Twelve years building the systems that keep software honest — from mobile automation frameworks to hardware-integrated lab testing. ISTQB-certified, AI-native, and always shipping quality earlier.
