@@ -4,7 +4,7 @@ import { CheckCircle, MapPin, GraduationCap, Globe, Briefcase } from "lucide-rea
 const sidebarItems = [
   { icon: MapPin, label: "Location", value: "Amsterdam, Netherlands" },
   { icon: GraduationCap, label: "Education", value: "B.Tech — Electrical & Electronics" },
-  { icon: Globe, label: "Languages", value: "English · Dutch (working)" },
+  { icon: Globe, label: "Languages", value: "English (fluent)\nDutch (A2)" },
   { icon: Briefcase, label: "Work Preference", value: "Amsterdam hybrid · Remote NL · Remote EU" },
 ];
 
