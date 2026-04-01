@@ -38,7 +38,7 @@ const ContactSection = () => {
             viewport={{ once: true }}
           >
             <p className="text-muted-foreground leading-relaxed mb-8">
-              I'm actively looking for my next senior QA or automation role — in Amsterdam (hybrid), remote-Netherlands, or remote-EU. Happy to connect about full-time roles, contract engagements, or just a conversation about quality engineering.
+              I'm actively looking for my next senior QA or automation role — in Amsterdam (hybrid), remote-Netherlands, or remote-EU. Happy to connect about full-time roles or just a conversation about quality engineering.
             </p>
             <div className="space-y-1">
               {contactLinks.map((link) => (

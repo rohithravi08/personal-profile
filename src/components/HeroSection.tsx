@@ -4,7 +4,6 @@ import heroImg from "@/assets/hero-portrait.jpg";
 const stats = [
   { value: "12+", label: "Years Experience" },
   { value: "6", label: "Industries" },
-  { value: "2d→2h", label: "Regression Cut" },
 ];
 
 const HeroSection = () => {
