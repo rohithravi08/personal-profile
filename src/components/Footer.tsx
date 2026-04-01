@@ -1,9 +1,9 @@
 const Footer = () => {
   return (
     <footer className="border-t border-border py-8">
-      <div className="container flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div className="container flex items-center justify-center">
         <span className="text-sm text-muted-foreground">
-          rohithravi08@gmail.com · Amsterdam, NL
+          © {new Date().getFullYear()} All rights reserved.
         </span>
       </div>
     </footer>
