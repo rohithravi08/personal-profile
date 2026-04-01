@@ -13,7 +13,7 @@ const Navbar = () => {
 
   return (
     <nav className="sticky top-0 z-50 bg-card/90 backdrop-blur-lg border-b border-border">
-      <div className="container relative flex items-center justify-center h-16">
+      <div className="container relative flex items-center justify-end md:justify-center h-16">
         <ul className="hidden md:flex items-center gap-8">
           {navLinks.map((link) => (
             <li key={link.label}>
