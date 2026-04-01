@@ -13,9 +13,7 @@ const Navbar = () => {
 
   return (
     <nav className="sticky top-0 z-50 bg-card/90 backdrop-blur-lg border-b border-border">
-      <div className="container flex items-center justify-between h-16">
-        <a href="#" className="font-display text-xl font-bold text-foreground" />
-
+      <div className="container relative flex items-center justify-center h-16">
         <ul className="hidden md:flex items-center gap-8">
           {navLinks.map((link) => (
             <li key={link.label}>
@@ -30,7 +28,7 @@ const Navbar = () => {
         </ul>
         <a
           href="#contact"
-          className="hidden md:inline-flex gradient-cta text-accent-foreground px-6 py-2.5 rounded-full text-sm font-semibold hover:opacity-90 transition-opacity"
+          className="hidden md:inline-flex absolute right-0 gradient-cta text-accent-foreground px-6 py-2.5 rounded-full text-sm font-semibold hover:opacity-90 transition-opacity"
         >
           Contact Me
         </a>
