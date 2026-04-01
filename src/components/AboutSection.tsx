@@ -44,7 +44,7 @@ const AboutSection = () => {
               </p>
               <div className="inline-flex items-center gap-2 bg-secondary/30 border border-secondary rounded-full px-4 py-2 text-sm text-foreground">
                 <span className="w-2 h-2 bg-primary rounded-full animate-pulse" />
-                Available from May 2026
+                Available from June 2026
               </div>
             </div>
           </motion.div>
