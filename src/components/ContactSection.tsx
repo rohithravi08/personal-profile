@@ -72,7 +72,7 @@ const ContactSection = () => {
             <div className="bg-card border border-border rounded-2xl p-8">
               <div className="inline-flex items-center gap-2 bg-secondary/30 border border-secondary rounded-full px-4 py-2 text-sm text-foreground mb-5">
                 <span className="w-2 h-2 bg-primary rounded-full animate-pulse" />
-                Available from May 2026
+                Available from June 2026
               </div>
               <h3 className="font-display text-xl font-bold text-foreground mb-4">
                 Open to senior QA & automation roles
