@@ -70,8 +70,8 @@ const ContactSection = () => {
             viewport={{ once: true }}
           >
             <div className="bg-card border border-border rounded-2xl p-8">
-              <div className="inline-flex items-center gap-2 bg-emerald-50 border border-emerald-200 rounded-full px-4 py-2 text-sm text-emerald-700 mb-5">
-                <span className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse" />
+              <div className="inline-flex items-center gap-2 bg-secondary/30 border border-secondary rounded-full px-4 py-2 text-sm text-foreground mb-5">
+                <span className="w-2 h-2 bg-primary rounded-full animate-pulse" />
                 Available from May 2026
               </div>
               <h3 className="font-display text-xl font-bold text-foreground mb-4">

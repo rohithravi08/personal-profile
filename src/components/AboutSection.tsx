@@ -42,8 +42,8 @@ const AboutSection = () => {
               <p className="text-muted-foreground leading-relaxed mb-6">
                 What sets me apart is rare cross-domain depth — from validating heat pump firmware against mobile app behaviour, to leading test migrations, to integrating AI tools into daily QA practice.
               </p>
-              <div className="inline-flex items-center gap-2 bg-emerald-50 border border-emerald-200 rounded-full px-4 py-2 text-sm text-emerald-700">
-                <span className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse" />
+              <div className="inline-flex items-center gap-2 bg-secondary/30 border border-secondary rounded-full px-4 py-2 text-sm text-foreground">
+                <span className="w-2 h-2 bg-primary rounded-full animate-pulse" />
                 Available from May 2026
               </div>
             </div>
