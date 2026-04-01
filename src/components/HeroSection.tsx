@@ -1,5 +1,4 @@
 import { motion } from "framer-motion";
-import heroImg from "@/assets/hero-portrait.jpg";
 
 const stats = [
   { value: "12+", label: "Years Experience" },
@@ -71,7 +70,7 @@ const HeroSection = () => {
             <div className="relative w-72 h-80 md:w-80 md:h-96">
               <div className="absolute inset-0 gradient-hero rounded-3xl rotate-6 opacity-80" />
               <img
-                src={heroImg}
+                src="https://i.postimg.cc/cLmkGqgy/DP.jpg"
                 alt="Rohith Ravi"
                 className="relative w-full h-full object-cover rounded-3xl shadow-2xl"
               />
