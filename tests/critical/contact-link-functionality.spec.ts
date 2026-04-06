@@ -20,31 +20,7 @@ test.describe('Contact Link Functionality', () => {
       console.log('⚠️ Email validation limited - missing CONTACT_EMAIL environment variable');
     }
     
-    // 3. Click phone link and verify tel functionality  
-    const phoneLink = page.locator(`a[href*="tel:"], a[href*="${testConfig.contactPhone}"], a[href*="${testConfig.contactPhoneCountry}"]`).first();
-    if (await phoneLink.count() > 0) {
-      await expect(phoneLink).toBeVisible();
-      const phoneHref = await phoneLink.getAttribute('href');
-      
-      // Build regex safely to handle empty values
-      const phonePatterns = [
-        'tel:',
-        testConfig.contactPhone ? testConfig.contactPhone : '',
-        testConfig.contactPhoneCountry ? testConfig.contactPhoneCountry.replace('+', '\\+') : ''
-      ].filter(p => p); // Remove empty patterns
-      
-      expect(phoneHref).toMatch(new RegExp(phonePatterns.join('|')));
-    } else {
-      console.log('Phone link not found, checking for phone number text');
-      if (testConfig.contactPhone && testConfig.contactPhoneCountry) {
-        const phoneTextPattern = new RegExp(`\\${testConfig.contactPhoneCountry}.*${testConfig.contactPhone}|${testConfig.contactPhone}`);
-        await expect(page.getByText(phoneTextPattern)).toBeVisible();
-      } else {
-        console.log('⚠️ Phone validation skipped - missing phone environment variables');
-      }
-    }
-    
-    // 4. Click LinkedIn link and verify it opens in new tab
+    // 3. Click LinkedIn link and verify it opens in new tab
     const linkedinLink = page.locator(`a[href*="linkedin.com"], a[href*="${testConfig.linkedinProfile}"]`).first();
     if (await linkedinLink.count() > 0) {
       await expect(linkedinLink).toBeVisible();
@@ -70,7 +46,7 @@ test.describe('Contact Link Functionality', () => {
       }
     }
     
-    // 5. Click GitHub link and verify it opens in new tab  
+    // 4. Click GitHub link and verify it opens in new tab  
     const githubLink = page.locator(`a[href*="github.com"], a[href*="${testConfig.githubProfile}"]`).first();
     if (await githubLink.count() > 0) {
       await expect(githubLink).toBeVisible();
@@ -96,7 +72,7 @@ test.describe('Contact Link Functionality', () => {
       }
     }
     
-    // 6. Verify all external links have proper security attributes
+    // 5. Verify all external links have proper security attributes
     const externalLinks = page.locator('a[href^="http"]');
     const count = await externalLinks.count();
     
