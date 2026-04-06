@@ -38,8 +38,6 @@ export const testConfig = {
   
   // Contact Information - Required from environment variables for privacy
   contactEmail: process.env.CONTACT_EMAIL || '',
-  contactPhone: process.env.CONTACT_PHONE || '',
-  contactPhoneCountry: process.env.CONTACT_PHONE_COUNTRY || '',
   linkedinProfile: process.env.LINKEDIN_PROFILE || '',
   githubProfile: process.env.GITHUB_PROFILE || '',
   
@@ -68,8 +66,6 @@ export const testConfig = {
 // Validation for required environment variables
 const requiredEnvVars = {
   CONTACT_EMAIL: testConfig.contactEmail,
-  CONTACT_PHONE: testConfig.contactPhone, 
-  CONTACT_PHONE_COUNTRY: testConfig.contactPhoneCountry,
   LINKEDIN_PROFILE: testConfig.linkedinProfile,
   GITHUB_PROFILE: testConfig.githubProfile
 };

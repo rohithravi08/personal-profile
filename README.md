@@ -58,7 +58,7 @@ The project includes comprehensive Playwright end-to-end tests for critical user
 
 #### Environment Configuration
 
-Tests can be customized using environment variables. For security, sensitive data (email, phone numbers, social profiles) is **not hardcoded** and must be provided via environment variables.
+Tests can be customized using environment variables. For security, sensitive data (email, social profiles) is **not hardcoded** and must be provided via environment variables.
 
 **Setup for Local Testing:**
 ```bash
@@ -76,8 +76,6 @@ BASE_URL=https://rohithwork.online/
 
 # Contact Information - YOUR ACTUAL VALUES for testing
 CONTACT_EMAIL=rohithravi08@gmail.com
-CONTACT_PHONE=617686606
-CONTACT_PHONE_COUNTRY=+31
 LINKEDIN_PROFILE=rohith-ravi
 GITHUB_PROFILE=rohithravi08
 
@@ -93,9 +91,7 @@ MAX_FCP=3000
 3. **CI/CD:** Set environment variables securely in the CI system
 
 **Required Environment Variables:**
-- `CONTACT_EMAIL` - Expected contact email address  
-- `CONTACT_PHONE` - Expected phone number
-- `CONTACT_PHONE_COUNTRY` - Country code (e.g., +31)
+- `CONTACT_EMAIL` - Expected contact email address
 - `LINKEDIN_PROFILE` - LinkedIn profile handle
 - `GITHUB_PROFILE` - GitHub username
 

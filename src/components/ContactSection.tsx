@@ -1,9 +1,8 @@
 import { motion } from "framer-motion";
-import { Mail, Phone, Linkedin, Github, ArrowRight } from "lucide-react";
+import { Mail, Linkedin, Github, ArrowRight } from "lucide-react";
 
 const contactLinks = [
   { icon: Mail, label: "Email", value: "rohithravi08@gmail.com", href: "mailto:rohithravi08@gmail.com" },
-  { icon: Phone, label: "Phone", value: "+31 617 686 606", href: "tel:+31617686606" },
   { icon: Linkedin, label: "LinkedIn", value: "linkedin.com/in/rohith-ravi", href: "https://linkedin.com/in/rohith-ravi/" },
   { icon: Github, label: "GitHub", value: "github.com/rohithravi08", href: "https://github.com/rohithravi08" },
 ];
