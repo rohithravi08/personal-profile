@@ -6,6 +6,7 @@ const skillCategories = [
     skills: [
       { name: "Maestro", key: true },
       { name: "Playwright", key: true },
+      { name: "Robot Framework" },
       { name: "Cypress" },
       { name: "Selenium" },
       { name: "Cucumber" },

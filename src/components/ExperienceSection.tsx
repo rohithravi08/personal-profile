@@ -9,6 +9,7 @@ const experiences = [
     title: "Senior QA Automation Engineer",
     bullets: [
       "Built mobile E2E framework from scratch using <strong>Maestro</strong> for iOS & Android — 50 test cases, regression reduced from <strong>2 days to 2 hours</strong>.",
+      "Built a BDD test automation suite for the internal support dashboard using <strong>Robot Framework</strong> and <strong>Playwright</strong>, covering 20+ test scenarios and reducing manual regression time from <strong>4 hours to 15 minutes</strong> with CI/CD integration via GitHub Actions.",
       "Conducted hardware validation in the test lab — verifying heat pump behaviour triggered via the mobile app.",
       "Integrated <strong>Claude Code, GitHub Copilot, and Gemini</strong> into daily QA workflow.",
       "Monitored application health via Grafana and Sentry; developed backend API tests using Jest.",
